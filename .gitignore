@@ -1,0 +1,10 @@
+# Environment Variables & Secrets (Wajib diabaikan oleh Git)
+.env
+.env.local
+.env.*.local
+# Compiled Class & IDE Files
+*.class
+target/
+build/
+.idea/
+.vscode/
