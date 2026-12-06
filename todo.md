@@ -7,7 +7,7 @@ Strategi: vertical slicing. Setelah fondasi minimal tersedia, setiap fitur dikem
 ## Slice 1 — Fondasi dan pemesanan Standard
 
 - [x] Task 1: Siapkan proyek Java JDK 17+ dengan paket model, view, controller dan pengujian.
-- [ ] Task 2: Buat abstract class Cinema (id, name, price) dan kontrak perhitungan admin. Validasi harga positif, tidak null, dan finite melalui exception.
+- [x] Task 2: Buat abstract class Cinema (id, name, price) dan kontrak perhitungan admin. Validasi harga positif, tidak null, dan finite melalui exception.
 - [ ] Task 3: Buat StandardCinema dengan harga Rp35.000 dan admin 10%. Terapkan polymorphism, OCP dan LSP.
 - [ ] Task 4: Buat Model Movie dan katalog tetap minimal dua film. Validasi ID dan judul film.
 - [ ] Task 5: Buat Model Order dengan orderId, cinema, movie, quantity, totalPay dan createdAt. Validasi referensi, ID, waktu dan jumlah tiket positif melalui exception; lindungi state dan Date. Hitung subtotal, admin dan total tanpa logika input/output (SRP).
