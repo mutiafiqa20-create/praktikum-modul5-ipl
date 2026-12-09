@@ -11,7 +11,7 @@ Strategi: vertical slicing. Setelah fondasi minimal tersedia, setiap fitur dikem
 - [x] Task 3: Buat StandardCinema dengan harga Rp35.000 dan admin 10%. Terapkan polymorphism, OCP dan LSP.
 - [x] Task 4: Buat Model Movie dan katalog tetap minimal dua film. Validasi ID dan judul film.
 - [x] Task 5: Buat Model Order dengan orderId, cinema, movie, quantity, totalPay dan createdAt. Validasi referensi, ID, waktu dan jumlah tiket positif melalui exception; lindungi state dan Date. Hitung subtotal, admin dan total tanpa logika input/output (SRP).
-- [ ] Task 6: Buat OrderViewer (View) dan OrderController (Controller) untuk memilih film, kelas Standard dan jumlah tiket, serta menampilkan struk lengkap dalam rupiah. Buat Main sebagai entry point MVC.
+- [x] Task 6: Buat OrderViewer (View) dan OrderController (Controller) untuk memilih film, kelas Standard dan jumlah tiket, serta menampilkan struk lengkap dalam rupiah. Buat Main sebagai entry point MVC.
 - [ ] Task 7: Simpan satu Order valid per pemesanan ke ArrayList<Order> dengan ID unik dan waktu pemesanan. Uji alur Standard dari pemilihan film hingga struk: 1 tiket Rp38.500 dan 3 tiket Rp115.500.
 
 **Kriteria selesai:** Pemesanan Standard berhasil dari CLI hingga struk dan pencatatan pesanan (AC-02, AC-03, AC-06, sebagian AC-01).
